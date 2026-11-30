@@ -1,6 +1,6 @@
 {
   "name": "@hygular/create-app",
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0",
   "description": "Official project creation CLI tool for the Hygular UI Engine",
   "type": "module",
   "bin": {
